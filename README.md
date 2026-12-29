@@ -14,7 +14,7 @@ If a forked Rails project can meet these criteria, we pledge to support and chee
 <!-- Please add your name in alphabetical order! -->
 |Name|Project/Affiliation|Contact|
 |-|-|-|
-|0x1eef|[llm.rb](https://github.com/llmrb/llm)|0x1eef@proton.me|
+|altruby|[r-uby-dev/llm](https://github.com/r-uby-dev/llm)|robert@r.uby.dev|
 |Aaron Allen|-|[https://aaronmallen.me](https://aaronmallen.me)|
 |Aaron Sumner|-|[@ruralocity@mastodon.social](https://mastodon.social/@ruralocity)|
 |Adrian McEwen|[MCQN Ltd](https://mcqn.com)|[@amcewen@mastodon.me.uk](https://mastodon.me.uk/@amcewen)|
